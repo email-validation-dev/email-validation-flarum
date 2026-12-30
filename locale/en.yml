@@ -1,0 +1,52 @@
+email-validation-signups:
+  admin:
+    about: Checks the email address of people who sign up by themselves with the API of email-validation.org. Only the address is sent. Accounts that you make are never checked. When a check cannot be made, the person signs up as before.
+    action: Action
+    answers: Checked addresses
+    answers_all: Show all answers
+    answers_bad: Show only addresses to look at
+    answers_help: The newest 200 answers. An answer is shown only while the account still has the address it is for.
+    answers_none: Nothing to show.
+    checked: Checked
+    daylimit: Checks for the whole forum in a day
+    daylimit_help: Counted from midnight UTC. Past the limit people sign up without a check. 0 is no limit.
+    email: Email
+    failed: This did not work. Reload the page and try again.
+    key: API key
+    key_delete: Delete the saved key
+    key_env: The key comes from the environment variable EMAIL_VALIDATION_ORG_API_KEY. A key saved here is not used.
+    key_help: With the permission “Validate addresses”. It is never shown again; leave the field empty to keep the saved one.
+    key_none: No key is saved.
+    key_refused: The other settings are saved, but this cannot be an API key. Copy it again.
+    key_saved: A key is saved.
+    last: "Last check that was not made: {time} ({code}). The person signed up as before."
+    mode: What to do
+    mode_help: Start with “Only mark” and look at the answers below. “Stop and mark” refuses a sign-up before the account exists.
+    mode_mark: Only mark
+    mode_off: Check nothing
+    mode_stop: Stop and mark
+    old: more than a day old, may have changed
+    problem_bad_region: "Nothing is checked: choose a region, European Union or United States."
+    problem_missing_key: "Nothing is checked: there is no API key."
+    reason: Reason
+    region: Region
+    region_choose: Choose a region
+    region_eu: European Union
+    region_help: Where addresses are sent.
+    region_us: United States
+    save: Save these settings
+    saved: The settings are saved.
+    status: Status
+    stoponremove: Stop on remove
+    stoponremove_help: Also stops every address with the action “remove”, for example a known spam trap.
+    stopstatuses: Answers that stop a sign-up
+    stopstatuses_help: Only with “Stop and mark”. An “unknown” never stops anybody.
+    test: Test the connection (free)
+    test_bad: "The test failed: {code}"
+    test_good: "The connection works. Credits: {credits}"
+    test_help: Save first. Asks for your credits; no address is sent. The key also needs the permission “Read balance and usage”.
+    username: Username
+    visitorlimit: Checks for one visitor in an hour
+    visitorlimit_help: A visitor is an IP address. Past the limit people sign up without a check. 0 is no limit.
+  api:
+    refused: Please use a different email address.

@@ -1,0 +1,41 @@
+{
+  "name": "email-validation/flarum-signups",
+  "description": "Checks the email address of people who sign up by themselves with the API of email-validation.org, and marks or stops bad ones.",
+  "type": "flarum-extension",
+  "license": "MIT",
+  "homepage": "https://email-validation.org/docs/guides/flarum/",
+  "keywords": ["flarum", "email", "email validation", "sign-up"],
+  "authors": [
+    {
+      "name": "Email Validation LLC",
+      "email": "support@email-validation.org",
+      "homepage": "https://email-validation.org/"
+    }
+  ],
+  "support": {
+    "docs": "https://email-validation.org/docs/guides/flarum/",
+    "email": "support@email-validation.org"
+  },
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-mbstring": "*",
+    "flarum/core": "^1.8 || ^2.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "EmailValidationOrg\\Signups\\": "src/"
+    }
+  },
+  "extra": {
+    "flarum-extension": {
+      "title": "email-validation.org: check sign-ups",
+      "category": "feature",
+      "icon": {
+        "name": "fas fa-envelope-open-text",
+        "backgroundColor": "#0f172a",
+        "color": "#ffffff"
+      }
+    }
+  }
+}
